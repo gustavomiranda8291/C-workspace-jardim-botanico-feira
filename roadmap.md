@@ -1,0 +1,4 @@
+- [x] Exibir as sete fotos em um carrossel para visitantes.
+- [x] Permitir adicionar, trocar, legendar, ordenar e remover fotos pelo painel.
+- [x] Verificar edição autenticada e exibição no computador e celular.
+- [x] Incluir o manual completo na área do feirante e verificar leitura e busca.
