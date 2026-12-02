@@ -1,10 +1,10 @@
-# Feira Jardim Botânico — Market Hub
+# Feira Jardim Botânico 
 
 Aplicação web da **Feira Jardim Botânico**, disponível em [feirajardimbotanico.store](https://www.feirajardimbotanico.store/).
 
 ## Sobre o Projeto
 
-O **Feira Jardim Botânico Market Hub** reúne a vitrine pública da feira, áreas dedicadas aos expositores/feirantes, autenticação e gestão administrativa, além de suporte a SEO (`sitemap.xml`) e banco de dados.
+O **Feira Jardim Botânico ** reúne a vitrine pública da feira, áreas dedicadas aos expositores/feirantes, autenticação e gestão administrativa, além de suporte a SEO (`sitemap.xml`) e banco de dados.
 
 ### Principais Funcionalidades e Áreas
 - **Página Inicial (`/`):** Apresentação da feira, hero e carrossel de fotos (`PhotoCarousel.tsx`).
